@@ -1,2 +1,10 @@
-Some of the problems associated with content-based filtering techniques are limited content analysis, over specialisation and sparsity of data
-Also, collaborative approaches exhibit cold-start, sparsity and scalability problems.
+problems associated with content-based filtering techniques are 1. 
+* limited content analysis
+* over specialisation
+* sparsity of data
+***
+
+problems associated with collaborative approaches are
+* cold-start
+* sparsity
+* scalability
