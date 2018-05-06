@@ -4,14 +4,14 @@ Major types of Recommendation Systems:
 * Popularity based Recommender
 * Content based Recommender
 * Collaborative Filtering Recommender
-*     Model based
-*         Clustering 
-*         Association
-*         Bayesian
-*         Neural Nets
-*     Memory based
-*         User based
-*         Item based
+     * Model based
+         * Clustering 
+         * Association
+         * Bayesian
+         * Neural Nets
+     * Memory based
+         * User based
+         * Item based
 * Hybrid Recommender
 ***
 
