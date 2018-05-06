@@ -15,7 +15,6 @@ Major types of Recommendation Systems:
 * Hybrid Recommender
 ***
 
-
 problems associated with content-based filtering techniques are 1. 
 * limited content analysis
 * over specialisation
@@ -27,11 +26,13 @@ problems associated with collaborative approaches are
 * sparsity
 * scalability
 ***
+
 Phases of recommendation process
-1. Information collection phase
-    1. Explicit feedback
-    2. Implicit feedback
-    3. Hybrid feedback
-2. Learning Phase - exploiting the user’s features from the feedback gathered.
-3. Prediction/recommendation phase
+* Information collection phase
+    * Explicit feedback
+    * Implicit feedback
+    * Hybrid feedback
+* Learning Phase - exploiting the user’s features from the feedback gathered.
+* Prediction/recommendation phase
 ***
+
