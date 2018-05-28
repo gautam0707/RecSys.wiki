@@ -15,10 +15,12 @@ Major types of Recommendation Systems:
 * Hybrid Recommender
 ***
 
-problems associated with content-based filtering techniques are 1. 
+problems associated with content-based filtering techniques are
 * limited content analysis
 * over specialisation
 * sparsity of data
+* they require rich description of items
+* Content over specialisation [40] is another serious problem of CBF technique. 
 ***
 
 problems associated with collaborative approaches are
@@ -36,7 +38,15 @@ Phases of recommendation process
 * Prediction/recommendation phase
 ***
 Content based filtering:
-    domain-dependent.
-    good for web page, publications and news recommendations.
-    **if/idf** or **naive bayes** or **decision trees** or **neural nets** are used to find the similarities among items
+    * domain-dependent.
+    * good for web page, publications and news recommendations.
+    * if/idf or naive bayes or decision trees or neural nets are used to find the similarities among items
+***
+
+Collaborative Filering Technique:
+domain independent
+
+
+
+
     
