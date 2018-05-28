@@ -35,4 +35,8 @@ Phases of recommendation process
 * Learning Phase - exploiting the user’s features from the feedback gathered.
 * Prediction/recommendation phase
 ***
-
+Content based filtering:
+    domain-dependent.
+    good for web page, publications and news recommendations.
+    **if/idf** or **naive bayes** or **decision trees** or **neural nets** are used to find the similarities among items
+    
